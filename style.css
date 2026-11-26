@@ -1,0 +1,964 @@
+
+/* Общие настройки сайта */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Плавная прокрутка */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Основной стиль */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f8f1;
+    color: #203b2c;
+}
+
+/* Верхнее меню */
+.header {
+    width: 100%;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+}
+
+/* Логотип */
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #245c3b;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #82a96b;
+}
+
+/* Навигация */
+.navigation {
+    display: flex;
+    gap: 30px;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: #355443;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.navigation a:hover {
+    color: #78a85a;
+}
+
+/* Главный экран */
+.hero {
+    min-height: 85vh;
+
+    display: flex;
+    align-items: center;
+
+    padding: 80px 7%;
+
+    background-image:
+        linear-gradient(
+            rgba(13, 45, 30, 0.55),
+            rgba(13, 45, 30, 0.55)
+        ),
+        url("images/almaty.jpg.jpeg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+/* Текст на главном экране */
+.hero-content {
+    max-width: 700px;
+    color: white;
+}
+
+/* Маленькая надпись */
+.small-title {
+    font-size: 14px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+    color: #d5e9c5;
+}
+
+/* Главный заголовок */
+.hero h1 {
+    font-size: 68px;
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #b8e58c;
+}
+
+/* Описание */
+.description {
+    font-size: 19px;
+    line-height: 1.7;
+    max-width: 550px;
+    margin-bottom: 35px;
+}
+
+/* Кнопки */
+.buttons {
+    display: flex;
+    gap: 18px;
+}
+
+/* Общий стиль кнопок */
+.button {
+    display: inline-block;
+    padding: 16px 35px;
+
+    border-radius: 30px;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+/* Зелёная кнопка */
+.button-green {
+    background-color: #9bd36b;
+    color: #183c25;
+}
+
+.button-green:hover {
+    background-color: #b6e991;
+    transform: translateY(-3px);
+}
+
+/* Светлая кнопка */
+.button-light {
+    border: 2px solid white;
+    color: white;
+}
+
+.button-light:hover {
+    background-color: white;
+    color: #245c3b;
+    transform: translateY(-3px);
+}
+
+/* Нижняя часть сайта */
+.footer {
+    padding: 25px 7%;
+
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+
+    background-color: #183c2b;
+    color: white;
+
+    font-size: 14px;
+}
+
+/* Адаптация для телефонов */
+@media (max-width: 768px) {
+
+    .header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .navigation {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 75vh;
+        padding: 50px 7%;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .description {
+        font-size: 16px;
+    }
+
+    .buttons {
+        flex-wrap: wrap;
+    }
+
+    .footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* ECO MAP */
+.map-section {
+    padding: 80px 7%;
+    background-color: #f4f8f1;
+    text-align: center;
+}
+
+.section-heading p {
+    color: #78a85a;
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.section-heading h2 {
+    font-size: 38px;
+    color: #245c3b;
+    margin-bottom: 15px;
+}
+
+.section-heading span {
+    color: #637568;
+    font-size: 17px;
+}
+
+.map-container {
+    margin-top: 40px;
+    overflow: hidden;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+.map-container iframe {
+    display: block;
+    border: none;
+}
+
+.map-button {
+    margin-top: 30px;
+}
+
+.map-button a {
+    display: inline-block;
+    padding: 15px 30px;
+    background-color: #245c3b;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.map-button a:hover {
+    background-color: #78a85a;
+}
+
+/* ТАБИҒИ БАҒЫТТАР */
+
+.destinations {
+    padding: 75px 7%;
+    background-color: #f4f8f1;
+}
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.destination-card {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+    transition: 0.3s;
+}
+
+.destination-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+
+/* Небольшие фотографии */
+.destination-card img {
+    width: 100%;
+    height: 155px;
+    object-fit: cover;
+    display: block;
+}
+
+.destination-info {
+    padding: 20px;
+}
+
+.destination-info h3 {
+    color: #245c3b;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.destination-info p {
+    color: #637568;
+    font-size: 14px;
+    line-height: 1.6;
+    min-height: 67px;
+    margin-bottom: 15px;
+}
+
+.destination-info a {
+    color: #548b43;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.destination-info a:hover {
+    color: #245c3b;
+}
+
+/* Для планшетов */
+@media (max-width: 900px) {
+    .destination-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Для телефонов */
+@media (max-width: 600px) {
+    .destination-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .destination-card img {
+        height: 190px;
+    }
+}
+
+/* ECO SOS DESIGN */
+
+.eco-sos {
+    width: 100%;
+    min-height: 100vh;
+    background:
+        linear-gradient(rgba(12, 42, 27, 0.65),
+                        rgba(12, 42, 27, 0.75)),
+        url("./images/eco-sos.jpeg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 20px;
+    box-sizing: border-box;
+}
+
+.sos-overlay {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.sos-content {
+    max-width: 800px;
+    width: 100%;
+    text-align: center;
+    color: white;
+}
+
+.sos-tag {
+    display: inline-block;
+    padding: 10px 22px;
+    border: 1px solid rgba(255,255,255,0.5);
+    border-radius: 30px;
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #e2f3d5;
+    margin-bottom: 30px;
+}
+
+.sos-content h2 {
+    font-size: clamp(42px, 6vw, 72px);
+    line-height: 1.15;
+    color: white;
+    margin-bottom: 28px;
+}
+
+.sos-content h2 span {
+    color: #a9d77f;
+}
+
+.sos-description {
+    max-width: 650px;
+    margin: 0 auto 22px;
+    font-size: 19px;
+    line-height: 1.8;
+    color: #f0f5ec;
+}
+
+.sos-message {
+    font-size: 16px;
+    color: #d2e9c3;
+    margin-bottom: 38px;
+}
+
+.sos-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 19px 38px;
+    background: #83b85e;
+    color: white;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.sos-button:hover {
+    background: #659b45;
+    transform: translateY(-4px);
+}
+
+.sos-button span {
+    font-size: 22px;
+}
+
+.sos-bottom-text {
+    margin-top: 55px;
+    font-size: 11px;
+    letter-spacing: 5px;
+    color: rgba(255,255,255,0.65);
+}
+
+@media (max-width: 600px) {
+    .eco-sos {
+        min-height: 85vh;
+        padding: 65px 20px;
+    }
+
+    .sos-description {
+        font-size: 16px;
+    }
+
+    .sos-button {
+        padding: 16px 25px;
+        font-size: 16px;
+
+    }
+}
+
+/* ECO TRAIL */
+
+
+.trail-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    align-items: stretch;
+}
+
+.trail-card {
+    width: 100%;
+    min-width: 0;
+    background: #f5f8f3;
+    border-radius: 18px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.trail-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+}
+
+@media (max-width: 900px) {
+    .trail-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .trail-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ECO PULSE */
+
+.eco-pulse {
+    padding: 100px 7%;
+    background: #eaf2e5;
+    text-align: center;
+    min-height: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pulse-heading {
+    max-width: 750px;
+}
+
+.pulse-heading > p:first-child {
+    color: #78a65b;
+    letter-spacing: 4px;
+    font-size: 13px;
+}
+
+.pulse-heading h2 {
+    font-size: 60px;
+    color: #245c3b;
+    margin: 20px 0;
+}
+
+.pulse-heading h2 span {
+    color: #8dbb68;
+}
+
+.pulse-heading h3 {
+    font-size: 25px;
+    margin-bottom: 18px;
+    color: #426d4b;
+}
+
+.pulse-heading > p:last-child {
+    color: #68796a;
+    font-size: 17px;
+    line-height: 1.8;
+}
+/* ECO GUIDE */
+
+.eco-guide {
+    padding: 90px 7%;
+    background: #f0f7ed;
+}
+
+.guide-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 50px;
+}
+
+.guide-label {
+    color: #5b9361;
+    font-weight: 700;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.guide-heading h2 {
+    font-size: 48px;
+    color: #173f2b;
+    margin: 12px 0;
+}
+
+.guide-heading h2 span {
+    color: #65a66b;
+}
+
+.guide-heading h3 {
+    color: #315d3d;
+    font-size: 23px;
+}
+
+.guide-heading p {
+    color: #647568;
+    line-height: 1.7;
+}
+
+.guide-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.guide-card {
+    background: white;
+    border-radius: 20px;
+    padding: 28px;
+    box-shadow: 0 8px 25px rgba(30, 70, 40, 0.08);
+    transition: 0.3s;
+}
+
+.guide-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(30, 70, 40, 0.14);
+}
+
+.guide-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.guide-card h3 {
+    color: #347447;
+    font-size: 21px;
+}
+
+.guide-card h4 {
+    color: #315d3d;
+    margin: 10px 0;
+}
+
+.guide-card p,
+.guide-card li {
+    color: #647568;
+    line-height: 1.8;
+}
+
+.guide-card ul {
+    padding-left: 20px;
+}
+
+.qr-card {
+    text-align: center;
+}
+
+.qr-placeholder {
+    width: 170px;
+    height: 170px;
+    margin: 20px auto;
+    background: #f4f8f1;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.qr-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.qr-card span {
+    color: #57905d;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.guide-photo {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 13px;
+    margin-top: 15px;
+}
+
+@media (max-width: 900px) {
+    .guide-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .guide-container {
+        grid-template-columns: 1fr;
+    }
+
+    .guide-heading h2 {
+        font-size: 36px;
+    }
+}
+
+/* ECO TRAIL - GRID LAYOUT */
+
+.eco-trail .trail-container {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 25px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.eco-trail .trail-card {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.eco-trail .trail-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+}
+
+@media (max-width: 900px) {
+    .eco-trail .trail-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+}
+
+@media (max-width: 600px) {
+    .eco-trail .trail-container {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+/* ECO TRAIL - DESTINATION CARDS */
+
+.destinations .eco-trail {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 25px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.destinations .destination-card {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    overflow: hidden;
+    border-radius: 18px;
+    background: #ffffff;
+}
+
+.destinations .destination-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+@media (max-width: 900px) {
+    .destinations .eco-trail {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+}
+
+@media (max-width: 600px) {
+    .destinations .eco-trail {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+/* ECO GUIDE - дополнительное оформление */
+
+.guide-heading > p:first-child {
+    color: #5b9361;
+    font-weight: 700;
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.guide-card:first-child {
+    text-align: center;
+}
+
+.guide-card:first-child span {
+    color: #57905d;
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+
+.guide-card ul {
+    margin-top: 12px;
+}
+
+@media (max-width: 600px) {
+    .guide-card {
+        padding: 22px;
+    }
+}
+
+/* ECO PULSE - DESIGN */
+
+.pulse-container {
+    max-width: 1200px;
+    margin: 55px auto 0;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    text-align: left;
+}
+
+.pulse-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(30, 70, 40, 0.08);
+    transition: 0.3s;
+}
+
+.pulse-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 14px 30px rgba(30, 70, 40, 0.15);
+}
+
+.pulse-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+}
+
+.pulse-info {
+    padding: 25px;
+}
+
+.pulse-category {
+    color: #78a65b;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.pulse-info h3 {
+    color: #245c3b;
+    font-size: 21px;
+    margin: 15px 0 12px;
+}
+
+.pulse-info p {
+    color: #68796a;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.pulse-challenge {
+    max-width: 1200px;
+    margin: 50px auto 0;
+    padding: 40px 25px;
+    border-radius: 20px;
+    background: #dcebd3;
+    text-align: center;
+}
+
+.pulse-challenge span {
+    color: #548b43;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.pulse-challenge h3 {
+    color: #245c3b;
+    font-size: 25px;
+    margin: 15px 0;
+}
+
+.pulse-challenge p {
+    color: #637568;
+    line-height: 1.7;
+}
+
+@media (max-width: 900px) {
+    .pulse-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .pulse-container {
+        grid-template-columns: 1fr;
+    }
+
+    .pulse-heading h2 {
+        font-size: 40px;
+    }
+}
+
+/* ECO PULSE - TIPS LIST */
+
+.pulse-info ul {
+    padding-left: 20px;
+    margin-top: 12px;
+}
+
+.pulse-info li {
+    color: #68796a;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.pulse-info a {
+    display: inline-block;
+    margin-top: 18px;
+    color: #548b43;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.pulse-info a:hover {
+    color: #245c3b;
+    transform: translateX(4px);
+}
+/* Плавное появление блоков */
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ECO ALMATY FOOTER */
+.footer {
+    background: #173f2b;
+    color: white;
+    text-align: center;
+    padding: 45px 20px 25px;
+    margin-top: 60px;
+}
+
+.footer h2 {
+    font-size: 28px;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.footer-slogan {
+    color: #c5dfbd;
+    margin-bottom: 25px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+    margin-bottom: 30px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #a9d78e;
+}
+
+.footer-copy {
+    border-top: 1px solid #557461;
+    padding-top: 20px;
+    margin-bottom: 10px;
+    font-size: 13px;
+}
+
+
+
